@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f2e9" />
+    <meta
+      name="description"
+      content="The culinary portfolio of Putu Giya Cendani, a pastry and cold kitchen professional with experience in Indonesia and the UAE."
+    />
+    <title>Putu Giya Cendani | Culinary Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+      <a class="wordmark" href="#top" aria-label="Putu Giya Cendani, home"
+        >PG<span>C</span></a
+      >
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a
+          class="nav-pdf"
+          href="assets/putu-giya-cendani-portfolio.pdf"
+          download
+          aria-label="Download portfolio PDF"
+          >PDF <span aria-hidden="true">↓</span></a
+        >
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Culinary Portfolio</p>
+          <h1 id="hero-title">Putu Giya <em>Cendani</em></h1>
+          <p class="hero-role">Pastry and Cold</p>
+          <p class="hero-description">
+            Four years in pastry and cold kitchen operations, with luxury hotel
+            experience in Indonesia and the UAE.
+          </p>
+          <a class="work-link" href="#work"
+            >Explore my work <span aria-hidden="true">↘</span></a
+          >
+        </div>
+        <div class="hero-photo">
+          <img
+            src="assets/giya.webp"
+            width="1500"
+            height="1125"
+            alt="Putu Giya Cendani in chef whites beside a buffet display"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="shell">
+          <div class="work-heading">
+            <h2 id="work-title">Selected work</h2>
+            <div
+              class="filters"
+              role="group"
+              aria-label="Filter work by category"
+              hidden
+            >
+              <button type="button" data-filter="all" aria-pressed="true">
+                All work
+              </button>
+              <button type="button" data-filter="desserts" aria-pressed="false">
+                Desserts
+              </button>
+              <button type="button" data-filter="cake" aria-pressed="false">
+                Cake Decorating
+              </button>
+              <button type="button" data-filter="salads" aria-pressed="false">
+                Salads &amp; Cold Dishes
+              </button>
+              <button type="button" data-filter="buffet" aria-pressed="false">
+                Buffet
+              </button>
+            </div>
+          </div>
+          <p class="visually-hidden" id="filter-status" role="status"></p>
+
+          <section
+            class="collection"
+            data-category="desserts"
+            aria-labelledby="desserts-title"
+          >
+            <h3 id="desserts-title">Desserts</h3>
+            <div class="photo-grid">
+              <a class="photo" href="assets/dessert-3.webp"
+                ><img
+                  src="assets/dessert-3.webp"
+                  width="960"
+                  height="1280"
+                  alt="Chocolate and cream dessert on a blue plate"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/dessert-1.webp"
+                ><img
+                  src="assets/dessert-1.webp"
+                  width="960"
+                  height="1280"
+                  alt="Green rolled dessert with fruit and crumbs on a grey plate"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/dessert-4.webp"
+                ><img
+                  src="assets/dessert-4.webp"
+                  width="852"
+                  height="1280"
+                  alt="Plated dessert with cream and a crisp garnish"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/dessert-2.webp"
+                ><img
+                  src="assets/dessert-2.webp"
+                  width="856"
+                  height="1280"
+                  alt="Layered dessert with strawberries served in a glass"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+            </div>
+          </section>
+
+          <section
+            class="collection"
+            data-category="cake"
+            aria-labelledby="cake-title"
+          >
+            <h3 id="cake-title">Cake Decorating</h3>
+            <div class="photo-grid">
+              <a class="photo" href="assets/cake-3.webp"
+                ><img
+                  src="assets/cake-3.webp"
+                  width="1280"
+                  height="1280"
+                  alt="Pink cake decorated with piped flowers and leaves"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/cake-4.webp"
+                ><img
+                  src="assets/cake-4.webp"
+                  width="960"
+                  height="1280"
+                  alt="Pink celebration cake with dark green rosettes"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/cake-2.webp"
+                ><img
+                  src="assets/cake-2.webp"
+                  width="960"
+                  height="1280"
+                  alt="Small cakes with colourful frosting in individual boxes"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/cake-1.webp"
+                ><img
+                  src="assets/cake-1.webp"
+                  width="960"
+                  height="1280"
+                  alt="Individual cakes topped with fresh fruit"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+            </div>
+          </section>
+
+          <section
+            class="collection"
+            data-category="salads"
+            aria-labelledby="salads-title"
+          >
+            <h3 id="salads-title">Salads &amp; Cold Dishes</h3>
+            <div class="photo-grid">
+              <a class="photo" href="assets/salad-2.webp"
+                ><img
+                  src="assets/salad-2.webp"
+                  width="960"
+                  height="1280"
+                  alt="Leaf salad with tomatoes and a floral garnish"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/salad-1.webp"
+                ><img
+                  src="assets/salad-1.webp"
+                  width="960"
+                  height="1280"
+                  alt="Salad with a crisp garnish on a patterned blue plate"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/salad-3.webp"
+                ><img
+                  src="assets/salad-3.webp"
+                  width="960"
+                  height="1280"
+                  alt="Mixed salad with fresh herbs in a dark bowl"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/salad-4.webp"
+                ><img
+                  src="assets/salad-4.webp"
+                  width="960"
+                  height="1280"
+                  alt="Cold dish served with red sauce and a crisp garnish"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+            </div>
+          </section>
+
+          <section
+            class="collection"
+            data-category="buffet"
+            aria-labelledby="buffet-title"
+          >
+            <h3 id="buffet-title">Buffet</h3>
+            <div class="photo-grid buffet-grid">
+              <a class="photo" href="assets/buffet-1.webp"
+                ><img
+                  src="assets/buffet-1.webp"
+                  width="1280"
+                  height="960"
+                  alt="Assorted platters arranged on a buffet counter"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/buffet-2.webp"
+                ><img
+                  src="assets/buffet-2.webp"
+                  width="1280"
+                  height="960"
+                  alt="Fresh fruit display with grapes, melons and dragon fruit"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/buffet-3.webp"
+                ><img
+                  src="assets/buffet-3.webp"
+                  width="1087"
+                  height="1450"
+                  alt="Individual cold dishes arranged for buffet service"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <a class="photo" href="assets/buffet-4.webp"
+                ><img
+                  src="assets/buffet-4.webp"
+                  width="1087"
+                  height="1450"
+                  alt="Buffet counter with a selection of cold dishes"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="shell about-inner">
+          <div>
+            <p class="eyebrow">Profile</p>
+            <h2 id="about-title">About Giya</h2>
+            <a
+              class="about-download"
+              href="assets/putu-giya-cendani-portfolio.pdf"
+              download
+              >Download portfolio <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="about-details">
+            <p>
+              I prepare desserts, pastries, salads and cold dishes, with a focus
+              on presentation. I enjoy learning new techniques and maintain high
+              kitchen standards through teamwork and discipline.
+            </p>
+            <dl class="experience">
+              <div>
+                <dt>Education</dt>
+                <dd>D1 Hospitality</dd>
+              </div>
+              <div>
+                <dt>Hotel experience</dt>
+                <dd>Indonesia and the UAE</dd>
+              </div>
+              <div>
+                <dt>Kitchen operations</dt>
+                <dd>Mise en place and à la carte service</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <span>Putu Giya Cendani</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Photo viewer">
+      <div class="lightbox-toolbar">
+        <div class="lightbox-status" aria-live="polite" aria-atomic="true">
+          <span class="lightbox-category"></span>
+          <span class="lightbox-count"></span>
+        </div>
+        <button
+          type="button"
+          class="lightbox-button close-photo"
+          aria-label="Close photo viewer"
+          autofocus
+        >
+          ×
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <button
+          type="button"
+          class="lightbox-button previous-photo"
+          aria-label="Previous photo"
+        >
+          ←
+        </button>
+        <div class="lightbox-image"></div>
+        <button
+          type="button"
+          class="lightbox-button next-photo"
+          aria-label="Next photo"
+        >
+          →
+        </button>
+      </div>
+    </dialog>
+  </body>
+</html>
